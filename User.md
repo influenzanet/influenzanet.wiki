@@ -6,7 +6,7 @@ Note that a user does not have to provide login credentials in order to get an a
 
 ## Roles
 ### User
-The role “User” is the default role and is assigned to every user that is not a researcher and is not assigned to a study.
+The role “User” is the default role and is assigned to every user that is not a researcher or admin and is not assigned to a study.
 
 ### Participant
 The role “Participant” is assigned to a user that participates in a study.
