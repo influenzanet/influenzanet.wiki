@@ -1,0 +1,8 @@
+## Study
+Studies are managed via the Study Management System. A study can be created and managed by a researcher. A study is run over a certain period that can be individually defined. User can participate in a study, by filling out surveys and providing data over the phone sensors, via the Influenzanet mobile app.
+
+## Survey
+Surveys can be created, managed and deleted by a researcher. In a survey, a number of questions are asked. Users of Influenzanet can fill out these surveys.
+
+## Questions
+A question is a request for information. Questions can be defined by a researcher and are given to participants to answer, via surveys. They can be closed-ended, where the researcher provides answer options, or open-ended, where no such option is given.
