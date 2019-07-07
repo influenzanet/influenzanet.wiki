@@ -14,5 +14,5 @@ The role “Participant” is assigned to a user that participates in a study.
 ### Researcher
 The role “Researcher” is assigned to users that are able to create and manage studies.
 
-###Admin
+### Admin
 The role “Admin” is assigned to users that are able to manage all the functionality of  Influenzanet.
