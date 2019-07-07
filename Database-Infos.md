@@ -11,3 +11,14 @@ In general, database names are structured as follows:
 The prefix `INF`, is used to be able to host different applications, or versions of influenaznet on the same cluster. 
 
 Of course, proper security rules has to be set, to limit access to each DBs data by different applications. 
+
+
+# Databases used in Influenzanet
+## User DB 
+Only personalized user-related data (e.g. email address, system preferences, etc.) are stored in this database.
+
+## Survey DB 
+This database holds only research study related information provided by the participants (e.g. survey answers, sensor data, etc.) or third party sources (e.g. weather data). All data points here are anonymized and once a user is deleted from the User DB, the entries cannot be linked to a person anymore.
+
+## Content DB 
+High-level analytics and other content that was generated specifically for an Instance can be stored and accessed in the content DB.
