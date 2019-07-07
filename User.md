@@ -1,17 +1,17 @@
-Everybody can join Influenzanet. However only citizens located in one of the Influenzanet member countries can participate in a study. 
+Influenzanet is open to the general population. However only citizens located in one of the Influenzanet member countries can participate in a study. 
 
-##Account
+## Account
 An account is created in the User DB for every Influenzanet member. Each Influenzanet account gets a role assigned.
 Note that a user does not have to provide login credentials in order to get an account created.
 
-##Roles
-###User
+## Roles
+### User
 The role “User” is the default role and is assigned to every user that is not a researcher and is not assigned to a study.
 
-###Participant
+### Participant
 The role “Participant” is assigned to a user that participates in a study.
 
-###Researcher
+### Researcher
 The role “Researcher” is assigned to users that are able to create and manage studies.
 
 ###Admin
