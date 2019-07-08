@@ -9,10 +9,10 @@ Note that a user does not have to provide login credentials in order to get an a
 The role “User” is the default role and is assigned to every user that is not a researcher or admin and is not assigned to a study.
 
 ### Participant
-The role “Participant” is assigned to a user that participates in a study.
+The role “Participant” is assigned to a user that participates in a [study](https://github.com/influenzanet/influenzanet/wiki/Studies-in-Influenzanet#study).
 
 ### Researcher
-The role “Researcher” is assigned to users that are able to create and manage studies.
+The role “Researcher” is assigned to users that are able to create and manage studies, as well as [surveys](https://github.com/influenzanet/influenzanet/wiki/Studies-in-Influenzanet#survey).
 
 ### Admin
 The role “Admin” is assigned to users that are able to manage all the functionality of  Influenzanet.
