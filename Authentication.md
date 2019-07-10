@@ -15,8 +15,8 @@ The login credentials used to access Influenzanet are email address and password
 ### Email address
 Any valid Email address is accepted.
 ### Password
-Password stored in the User DB. For security reasons they are not stored in plain text but are hashed with a salt.
-(Are there any rules that need to be followed, regarding the password (length; Different types of character;...))
+Password stored in the User DB. For security reasons they are not stored in plain text but are [hashed](https://en.wikipedia.org/wiki/Hash_function) with a [salt](https://en.wikipedia.org/wiki/Salt_(cryptography)).
+(Question: Are there any rules that need to be followed, regarding the password (length; Different types of character;...))
 
 
 ## Token
