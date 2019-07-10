@@ -6,3 +6,8 @@ Surveys can be created, managed and deleted by a researcher. In a survey, a numb
 
 ## Questions
 A question is a request for information. Questions can be defined by a researcher and are given to participants to answer, via surveys. They can be closed-ended, where the researcher provides answer options, or open-ended, where no such option is given.
+
+## Phone Sensors
+Phone sensor data is provided by users that have the Influenzanet mobile app installed and are logged in.
+
+(ToDo: What phone sensors are we accessing?)
