@@ -14,3 +14,10 @@ It was first launched in
 * Switzerland (Grippenet, 2016). 
 
 The InfluenzaNet consortium was established in 2009, to introduce a uniform system for monitoring influenza-like-illnesses and stimulate collaboration among the different countries. Among the supporters of InfluenzaNet are private individuals, numerous national agencies and foundations, as well as the European Commission. Furthermore, InfluenzaNet inspired and supported similar systems outside of Europe.
+
+## Parties working on the development of Influenzanet 2.0
+
+* **ISI Foundation**, Turin, Italy - Project lead and coordination
+* **DFKI - German Center for Artificial Intelligence**, Kaiserslautern, Germany - Research of technologies for privacy-preserving, participatory data collection; master’s, bachelor thesis and student projects around Influenzanet 2.0
+* **INSERM**, Sorbonne Université, Institut Pierre Louis d'Epidemiologie et de Santé Publique Paris, France - Requirements engineering, development of data analytics methods 
+* **coneno**, Germany - Technical infrastructure and software development
