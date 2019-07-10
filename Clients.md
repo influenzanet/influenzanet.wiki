@@ -5,3 +5,9 @@ The [frontend](https://en.wikipedia.org/wiki/Front_and_back_ends) of the web app
 
 ## Mobile Application
 The mobile application is available both in [IOS](https://en.wikipedia.org/wiki/IOS) and [Android](https://en.wikipedia.org/wiki/Android_(operating_system)). The frontend of the mobile app is developed with [flutter](https://flutter.dev/).
+
+### Mobile application Form
+#### Signup Form
+The signup form consists of a text “Create an account”, a form for the email address and a form for the password, a link to the login form, in case the user wants to log in instead and a button “create account”, which is activated, when the two forms (email and password) are filled out.
+#### Login Form
+The Login form consists of a text “Login”, a form for the email address with the text “Email” and a form password with the text “password”.
