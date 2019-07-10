@@ -10,4 +10,7 @@ A question is a request for information. Questions can be defined by a researche
 ## Phone Sensors
 Phone sensor data is provided by users that have the Influenzanet mobile app installed and are logged in.
 
-(ToDo: What phone sensors are we accessing?)
+*ToDo:* 
+* What phone sensors are we accessing?
+* What information are we interested in?
+* How does it work?
