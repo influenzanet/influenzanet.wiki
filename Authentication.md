@@ -1,4 +1,4 @@
-When a [user](https://github.com/influenzanet/influenzanet/wiki/User) wants access Influenzanet via the [mobile app](https://github.com/influenzanet/influenzanet/wiki/Clients#mobile-application), three possibilities are offered to the user. 
+When a [user](https://github.com/influenzanet/influenzanet/wiki/User) is logged out and wants access Influenzanet via the [mobile app](https://github.com/influenzanet/influenzanet/wiki/Clients#mobile-application), three possibilities are offered to the user. 
 * Sign up
 * Login
 * Take a look
