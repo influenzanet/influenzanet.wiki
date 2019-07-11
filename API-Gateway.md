@@ -24,12 +24,23 @@ The API Gateway is the service implementation for the API entry point of the bac
 * userEmailVerifyHandl
 
 ### Token
-#### functions
+#### Functions
 * connectToAuthServiceServer
 * InitTokenEndpoints
 
    Creates all API routes on the supplied RouterGroup
 * tokenRenewHandl
+
+### Survey
+#### Functions
+* InitSurveyEndpoints
+
+   Creates all API routes on the supplied RouterGroup
+* surveySubmitHandl
+* surveyUpdateHandl
+* surveyGetHandl
+* surveyGetAllHandl
+
 
 
 
