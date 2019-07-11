@@ -1,6 +1,7 @@
 Influenzanet will come with a default client application, but also allows member institutions to have their own applications for specific user groups. Client applications can be developed as a web application, native mobile apps or any thinkable future platform which supports standard [HTTP communication](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol).
 
 ## Web application
+The Web application is a user interface for participants and researchers.
 The [frontend](https://en.wikipedia.org/wiki/Front_and_back_ends) of the web application is developed with [React.js](https://reactjs.org/).
 
 ## Mobile Application
