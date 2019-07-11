@@ -9,7 +9,7 @@ The API Gateway is the service implementation for the API entry point of the bac
 #### Functions
 * connectToUserManagementServer
 * InitUserEndpoints
-InitUserEndpoints creates all API routes on the supplied RouterGroup
+   InitUserEndpoints creates all API routes on the supplied RouterGroup
 * userLoginHandl
 * userSignupHandl
 * userPasswordChangeHandl
@@ -26,7 +26,7 @@ InitUserEndpoints creates all API routes on the supplied RouterGroup
 #### functions
 * connectToAuthServiceServer
 * InitTokenEndpoints
-InitTokenEndpoints creates all API routes on the supplied RouterGroup
+   InitTokenEndpoints creates all API routes on the supplied RouterGroup
 * tokenRenewHandl
 
 
