@@ -1,5 +1,6 @@
 ## Overview
 The User Management Service is responsible for handling any user related requests.
+The repository can be found [here](https://github.com/influenzanet/user-management-service/tree/master).
 ## API-Methods
 ### Signup 
 Register a new user account with the given email address and password, if they match the validation criteria (valid email format and password at least 6 characters including letters and numbers).
