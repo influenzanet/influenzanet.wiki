@@ -13,6 +13,7 @@ Authentication service for the InfluenzaNet backend. The repository can be found
 
 
 * UserLoginResponse
+
    Holds id and role the user is authenticated for
   * ID
   * Roles
