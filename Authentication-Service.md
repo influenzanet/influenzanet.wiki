@@ -36,6 +36,10 @@ Authentication service for the InfluenzaNet backend. The repository can be found
   * AuthenticatedRole 
 
 
+### Functions
+*ToDo:*
+* add functions
+
 
 
 
