@@ -6,9 +6,9 @@ Authentication service for the InfluenzaNet backend. The repository can be found
 
 ## Endpoints
 * userCredentials
-** Email
-** Password
-** Role
+  * Email
+  * Password
+  * Role
 
 
 
