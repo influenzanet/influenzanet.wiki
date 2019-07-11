@@ -22,5 +22,14 @@ InitUserEndpoints creates all API routes on the supplied RouterGroup
 * removeSubProfileHandl
 * userEmailVerifyHandl
 
+### Token
+#### functions
+* connectToAuthServiceServer
+* InitTokenEndpoints
+InitTokenEndpoints creates all API routes on the supplied RouterGroup
+* tokenRenewHandl
+
+
+
 
 
