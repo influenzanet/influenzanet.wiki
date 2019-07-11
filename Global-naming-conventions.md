@@ -20,6 +20,9 @@ The role “Admin” is assigned to users that are able to manage all the functi
 # Study
 Studies are managed via the Study Management System. A study can be created and managed by a [researcher](https://github.com/influenzanet/influenzanet/wiki/User#researcher) and is run over a certain period that can be individually defined. [User](https://github.com/influenzanet/influenzanet/wiki/User) can participate in a study, by filling out surveys and providing data over the phone sensors, via the Influenzanet mobile app.
 
+## Participant
+An individual for whom a data has been provided in a Survey (for a User or by a User for another individual in his household - his child for example)
+
 ## Survey
 Surveys can be created, managed and deleted by a researcher. In a survey, a number of questions are asked. Users of Influenzanet that participate in a study, in which the particular survey is used, can fill out these surveys.
 
