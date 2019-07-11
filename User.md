@@ -1,7 +1,7 @@
 Influenzanet is open to the general population. However only citizens located in one of the Influenzanet member countries can participate in a study. 
 
 ## Account
-An account is created by the User Management System and stored in the [User DB](https://github.com/influenzanet/influenzanet/wiki/Database-Infos#user-db) for every Influenzanet member. Each Influenzanet account gets a role assigned.
+An account is created by the User Management System and stored in the [User DB](https://github.com/influenzanet/influenzanet/wiki/Database-Infos#user-db) for every Influenzanet member. Each Influenzanet account gets roles assigned.
 Note that a user does not have to provide login credentials in order to get an account created.
 
 ## Roles
