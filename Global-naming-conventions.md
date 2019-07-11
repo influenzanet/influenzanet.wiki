@@ -1,8 +1,19 @@
 This page describes naming conventions in programs for common objects/concepts in InfluenzaNet project
 
-User
+# User
+Influenzanet is open to the general population. However only citizens located in one of the Influenzanet member countries can participate in a study. 
 
-Profile
+## Account
+An account is created by the User Management System and stored in the [User DB](https://github.com/influenzanet/influenzanet/wiki/Database-Infos#user-db) for every Influenzanet member. Each Influenzanet account gets roles assigned.
+Note that a user does not have to provide login credentials in order to get an account created.
 
-Account
+## Roles
+### User
+The role “User” is the default role and is assigned to every user that is not a researcher or admin and is not assigned to a study.
+
+### Researcher
+The role “Researcher” is assigned to users that are able to create and manage studies, as well as [surveys](https://github.com/influenzanet/influenzanet/wiki/Studies-in-Influenzanet#survey) within a specific instance.
+
+### Admin
+The role “Admin” is assigned to users that are able to manage all the functionality of  Influenzanet.
 
