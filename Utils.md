@@ -5,3 +5,13 @@ Utility functions are used in multiple services in the Influenzanet project to m
 Among others, these functions use the [Gin Web Framework](https://github.com/gin-gonic/gin).
 
 Dependance management uses [Dep](https://github.com/golang/dep).
+
+
+## Utility Functions
+### ForwardPostRequestWithAuth
+*ToDo*
+* What does that function do?
+
+### UntouchedPostForward
+*ToDo*
+* What does that function do?
