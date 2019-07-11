@@ -5,6 +5,7 @@ Authentication service for the InfluenzaNet backend. The repository can be found
 *ToDo:*
 * Add general description
 
+<br/><br/>
 ## Messaging Service
 The Messaging Service is the backend service responsible to manage to send out messages.
 The Messaging Service repository can be found [here](https://github.com/influenzanet).
@@ -13,7 +14,7 @@ The Messaging Service repository can be found [here](https://github.com/influenz
 *ToDo:*
 * Add general description
 
-
+<br/><br/>
 ## User Management Service
 ### Overview
 The User Management Service is responsible for handling any user related requests.
