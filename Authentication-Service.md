@@ -11,20 +11,23 @@ Authentication service for the InfluenzaNet backend. The repository can be found
   * Password
   * Role
 
-* UserLoginResponse
 
+* UserLoginResponse
    Holds id and role the user is authenticated for
   * ID
   * Roles
   * AuthenticatedRole
+
 
 * userSignupResponse
   * ID
   * Roles
   * AuthenticatedRole
 
+
 * errorResponse 
   * Error
+
 
 * tokenMessage
   * Token
