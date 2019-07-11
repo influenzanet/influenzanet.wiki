@@ -15,10 +15,10 @@ Of course, proper security rules has to be set, to limit access to each DBs data
 
 # Databases used in Influenzanet
 ## User DB 
-Only personalized [user-related](https://github.com/influenzanet/influenzanet/wiki/User) data (e.g. email address, system preferences, etc.) are stored in this database.
+Only personalized [user-related](https://github.com/influenzanet/influenzanet/wiki/Global-naming-conventions#User) data (e.g. email address, system preferences, etc.) are stored in this database.
 
 ## Survey DB 
-This database holds only research [study](https://github.com/influenzanet/influenzanet/wiki/Studies-in-Influenzanet) related information provided by the [participants](https://github.com/influenzanet/influenzanet/wiki/Global-naming-conventions#User) (e.g. [survey](https://github.com/influenzanet/influenzanet/wiki/Studies-in-Influenzanet#survey) answers, sensor data, etc.) or third party sources (e.g. weather data). All data points here are anonymized and once a user is deleted from the User DB, the entries cannot be linked to a person anymore.
+This database holds only research [study](https://github.com/influenzanet/influenzanet/wiki/Global-naming-conventions#Study) related information provided by the [participants](https://github.com/influenzanet/influenzanet/wiki/Global-naming-conventions#User) (e.g. [survey](https://github.com/influenzanet/influenzanet/wiki/Global-naming-conventions#survey) answers, sensor data, etc.) or third party sources (e.g. weather data). All data points here are anonymized and once a user is deleted from the User DB, the entries cannot be linked to a person anymore.
 
 ## Content DB 
 High-level analytics and other content that was generated specifically for an Instance can be stored and accessed in the content DB.
