@@ -2,6 +2,7 @@ Influenzanet will come with a default client application, but also allows member
 
 ## Web application
 The Web application is a user interface for participants and researchers.
+[Here](https://github.com/influenzanet/web-client/tree/master), the repository can be found.
 The [frontend](https://en.wikipedia.org/wiki/Front_and_back_ends) of the web application is developed with [React.js](https://reactjs.org/).
 
 ## Mobile Application
