@@ -1,3 +1,4 @@
+# User Management Service
 ## Overview
 The User Management Service is responsible for handling any user related requests.
 The repository can be found [here](https://github.com/influenzanet/user-management-service/tree/master).
