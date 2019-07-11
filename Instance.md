@@ -1,5 +1,0 @@
-Influenzanet will be used in [multiple European countries](https://github.com/influenzanet/influenzanet/wiki/Influenzanet-History-&-Members). Due to different legislations in these countries, each country will have a unique instance, separated from the other instances. An instance is a single backend installation that supports the connection of multiple [database](https://github.com/influenzanet/influenzanet/wiki/Database-Infos) instances, for example, to store data of different regions separately. Each instance consists of their own separate [user](https://github.com/influenzanet/influenzanet/wiki/Database-Infos#user-db), [survey](https://github.com/influenzanet/influenzanet/wiki/Database-Infos#survey-db) and [content](https://github.com/influenzanet/influenzanet/wiki/Database-Infos#content-db) database.
-
-
-## Instance Manager
-Every instance has its own instance managers. Usually, these are admins and researcher from a particular instance.
