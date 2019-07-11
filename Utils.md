@@ -9,9 +9,9 @@ Dependance management uses [Dep](https://github.com/golang/dep).
 
 ## Utility Functions
 ### ForwardPostRequestWithAuth
-*ToDo*
+*ToDo:*
 * What does that function do?
 
 ### UntouchedPostForward
-*ToDo*
+*ToDo:*
 * What does that function do?
