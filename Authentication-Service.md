@@ -37,9 +37,11 @@ Authentication service for the InfluenzaNet backend. The repository can be found
 
 
 ### Functions
-*ToDo:*
-* add functions
-
+* checkTokenAgeMaturity
+* loginHandl
+* signupHandl
+* validateTokenHandl
+* renewTokenHandl
 
 
 
