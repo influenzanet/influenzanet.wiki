@@ -25,7 +25,7 @@ db:
    credentials_path: <secret file path>
    timeout: 10
 ``` 
-<service_id> is the name of the service
+<service_id> is the name of the service, <service_address> the internal address of the service
 
 - user_management :  
 - authentication : 
