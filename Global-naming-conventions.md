@@ -28,9 +28,19 @@ An individual for whom a data has been provided in a Survey (for a User or by a 
 ## Survey
 A survey is a data collection tool to perform survey research.
 Surveys can be created, managed and deleted by a researcher. In a survey, a number of questions are asked. Users of Influenzanet that participate in a study, in which the particular survey is used, can fill out these surveys.
+Surveys have an optional title and an optional description and can consist of multiple pages with multiple elements. An element can either be a question type or an additional element.
 
 ## Questions
 A question is a request for information. Questions can be defined by a researcher and are given to participants to answer, via surveys. They can be closed-ended, where the researcher provides answer options, or open-ended, where no such option is given.
+
+## Additional Element
+An additional element can be placed anywhere in a survey. Three types of additional elements can be distinguished: text, picture, file.
+### Text
+Text that can be used in order to provide additional information to the participant.
+### Picture
+JPG or PNG file.
+### File
+A file that can be downloaded by the participant.
 
 ## Phone Sensors
 Phone sensor data is provided by users that have the Influenzanet mobile app installed and are logged in.
