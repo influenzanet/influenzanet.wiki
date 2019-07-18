@@ -47,7 +47,7 @@ Allows defining the duration of a study.
 Surveys can be sent out manually, time-triggered and event-triggered. 
 In the case of manually sending out surveys, the researcher can request the surveys to be sent to participants.
 In the case of time-triggered sending out of surveys, the surveys will be sent out, after a defined period has passed, or once a specific date and time are reached.
-In the case of event-triggered sending out of surveys, surveys can be sent out, once an event has occured. 
+In the case of event-triggered sending out of surveys, surveys can be sent out, once an event has occurred. 
  
 
 ## Survey Management System
