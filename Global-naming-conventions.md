@@ -25,6 +25,19 @@ Studies are managed via the Study Management System. A study can be created and 
 ## Participant
 An individual for whom a data has been provided in a Survey (for a User or by a User for another individual in his household - his child for example)
 
+## Trigger
+A trigger consists of a condition and an action. Once a condition is fulfilled, an action will be performed.
+
+### Condition
+A condition is a state.
+*ToDo:*
+* Add text
+
+### Action
+An action is a process to be performed.
+*ToDo:*
+* Add text
+
 ## Survey
 A survey is a data collection tool to perform survey research.
 Surveys can be created, managed and deleted by a researcher. In a survey, several questions are asked. Users of Influenzanet that participate in a study, in which the particular survey is used, can fill out these surveys.
