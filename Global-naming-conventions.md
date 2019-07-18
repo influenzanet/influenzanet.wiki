@@ -31,7 +31,15 @@ Surveys can be created, managed and deleted by a researcher. In a survey, a numb
 Surveys have an optional title and an optional description and can consist of multiple pages with multiple elements. An element can either be a question type or an additional element.
 
 ## Questions
-A question is a request for information. Questions can be defined by a researcher and are given to participants to answer, via surveys. They can be closed-ended, where the researcher provides answer options, or open-ended, where no such option is given.
+A question is a request for information. Questions can be defined by a researcher and are given to participants to answer, via surveys. A question can be Yes/No questions, Open-end quenstion, Closed-end question, Ranking, Table/Matrix and Polarity Profile.
+### Yes/No question
+This question type can be answered with yes or no.
+### Open-end question
+With this type of question, no answer options are given to the participant. Open-end questions answer options are:
+* Single line input box
+* Multiple line input box
+* Single line input box with text in front and/or after the input box.
+* Multiple single line input box with text in front and/or after the input box.
 
 ## Additional Element
 An additional element can be placed anywhere in a survey. Three types of additional elements can be distinguished: text, picture, file.
