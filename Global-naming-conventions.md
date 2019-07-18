@@ -30,11 +30,13 @@ A trigger consists of a condition and an action. Once a condition is fulfilled, 
 
 ### Condition
 A condition is a state.
+
 *ToDo:*
 * Add text
 
 ### Action
 An action is a process to be performed.
+
 *ToDo:*
 * Add text
 
