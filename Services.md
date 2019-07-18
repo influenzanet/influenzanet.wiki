@@ -40,7 +40,7 @@ Click [here](https://github.com/influenzanet/user-management-service/blob/dev/do
 Change the password of the user to the new one after checking that all credentials are correct.
 Click [here](https://github.com/influenzanet/user-management-service/blob/dev/docs/api-methods/change-password.md) for more details.
 
-## Study Management System
+## Study Management Service
 This service is responsible for the management of [studies](https://github.com/influenzanet/influenzanet/wiki/Global-naming-conventions#study). Studies can be created, managed and deleted.
 Allows defining the duration of a study.  
 
@@ -50,5 +50,11 @@ In the case of time-triggered sending out of surveys, the surveys will be sent o
 In the case of event-triggered sending out of surveys, surveys can be sent out, once an event has occurred. 
  
 
-## Survey Management System
+## Survey Management Service
 This service is responsible for creating, editing and deleting of surveys.
+
+## Sensor Management Service
+This service is responsible for managing sensor data.
+
+## Data Visualization Service
+This service is responsible for preparing the data for visualization.
