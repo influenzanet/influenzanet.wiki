@@ -8,22 +8,25 @@ An account is created by the User Management System and stored in the [User DB](
 Note that a user does not have to provide login credentials in order to get an account created.
 
 ## Roles
+Multiple roles can be assigned to one user.
+
 ### User
 The role “User” is the default role and is assigned to every user that is not a researcher or admin and is not assigned to a study.
 
 ### Researcher
-The role “Researcher” is assigned to users that are able to create and manage studies, as well as [surveys](https://github.com/influenzanet/influenzanet/wiki/Studies-in-Influenzanet#survey) within a specific instance.
+The role “Researcher” is assigned to users that are able to create and manage studies, as well as [surveys](https://github.com/influenzanet/influenzanet/wiki/Global-naming-conventions#survey) within a specific instance.
 
 ### Admin
 The role “Admin” is assigned to users that are able to manage all the functionality of  Influenzanet.
 
 # Study
-Studies are managed via the Study Management System. A study can be created and managed by a [researcher](https://github.com/influenzanet/influenzanet/wiki/User#researcher) and is run over a certain period that can be individually defined. [User](https://github.com/influenzanet/influenzanet/wiki/User) can participate in a study, by filling out surveys and providing data over the phone sensors, via the Influenzanet mobile app.
+Studies are managed via the Study Management System. A study can be created and managed by a [researcher](https://github.com/influenzanet/influenzanet/wiki/Global-naming-conventions#researcher) and is run over a certain period that can be individually defined. [User](https://github.com/influenzanet/influenzanet/wiki/Global-naming-conventions#user-1) can participate in a study, by filling out surveys and providing data over the phone sensors, via the Influenzanet mobile app.
 
 ## Participant
 An individual for whom a data has been provided in a Survey (for a User or by a User for another individual in his household - his child for example)
 
 ## Survey
+A survey is a data collection tool to perform survey research.
 Surveys can be created, managed and deleted by a researcher. In a survey, a number of questions are asked. Users of Influenzanet that participate in a study, in which the particular survey is used, can fill out these surveys.
 
 ## Questions
