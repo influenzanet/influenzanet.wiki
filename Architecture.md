@@ -1,5 +1,6 @@
 # Clients
 Influenzanet will come with a default client application, but also allows member institutions to have their own applications for specific user groups. Client applications can be developed as a web application, native mobile apps or any thinkable future platform which supports standard [HTTP communication](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol).
+The user interface (UI) is loaded according to the [role](https://github.com/influenzanet/influenzanet/wiki/Global-naming-conventions#roles) of the user. Three different UIs can be distinguished: User UI, Researcher UI, and Admin UI. 
 
 ## Web application
 The Web application is a user interface for participants and researchers.
