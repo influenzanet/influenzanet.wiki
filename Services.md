@@ -33,11 +33,16 @@ The Messaging Service repository can be found [here](https://github.com/influenz
 This service manages the way(s) to communicate messages to the user
 His goal is to route messages using the *best* way for the user (from his preferences, usage) 
 
+### Functions
+* Send Emails
+* Send SMS
+* Push Notifications
+
 ## User Management Service
 
 ### Overview
 
-The User Management Service is responsible for handling any user related requests.
+The User Management Service is responsible for handling any user-related requests.
 The repository can be found [here](https://github.com/influenzanet/user-management-service/tree/master).
 
 ### API-Methods
