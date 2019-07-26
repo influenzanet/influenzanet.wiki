@@ -4,7 +4,24 @@ Authentication service for the InfluenzaNet backend. The repository can be found
 
 ### General Description
 
-Authentication service manages authentication of the user and the (creation, validation) tokens used by the other services to identify the user session;
+Authentication service manages authentication of the user and the (creation, validation) tokens used by the other services to identify the user session.
+
+### Functions
+* Login
+  * Login with login credentials
+  * Login with Facebook
+  * Login with Google
+* Handling of failed login attempts
+  * Tracking number of failed login attempts
+  * Reset after a successful attempt
+  * Slow down login if more than x attempts
+  * Block after more than x tries
+* Sign-up
+  * Upon signing up, a new user should type their desired password twice. 
+Validator checks whether the two passwords are the same.
+* Remove all temporary tokens from a user (e.g. when a user gets deleted)
+  
+
 
 ## Messaging Service
 
