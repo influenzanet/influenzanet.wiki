@@ -37,9 +37,12 @@ TempToken is a database entry for a temporary token. It has the following proper
 * InstanceID
 
 ### JSON Web Token
-*ToDo:* 
-* What are they used for?
-* How do they work?
+#### What are they used for?
+JSON Web Token (JWT) are used for authentication purposes. Detailed descriptions of JSON Web Token can be found [here](https://en.wikipedia.org/wiki/JSON_Web_Token#Use) and [here](https://jwt.io/introduction/).
+Once a user successfully logs in with its login-credentials, a JWT will be returned to the user and stored locally. 
+#### How do they work?
+*ToDo:*
+* Add content
 
 ### Device Token
 *ToDo:*
