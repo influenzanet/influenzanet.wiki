@@ -1,3 +1,5 @@
+The architecture is based on a facade pattern, where clients communicate with the system via an API Gateway.
+
 # Clients
 Influenzanet will come with a default client application, but also allows member institutions to have their own applications for specific user groups. Client applications can be developed as a web application, native mobile apps or any thinkable future platform which supports standard [HTTP communication](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol).
 The user interface (UI) is loaded according to the [role](https://github.com/influenzanet/influenzanet/wiki/Global-naming-conventions#roles) of the user. Three different UIs can be distinguished: User UI, Researcher UI, and Admin UI. 
@@ -20,7 +22,7 @@ On the [backend side](https://en.wikipedia.org/wiki/Front_and_back_ends), we des
 
 
 # Instances
-Influenzanet will be used in [multiple European countries](https://github.com/influenzanet/influenzanet/wiki/Influenzanet-History-&-Members). Due to different legislations in these countries, each country will have a unique instance, separated from the other instances. An instance is a single backend installation that supports the connection of multiple [database](https://github.com/influenzanet/influenzanet/wiki/Database-Infos) instances, for example, to store data of different regions separately. Each instance consists of their own separate [user](https://github.com/influenzanet/influenzanet/wiki/Database-Infos#user-db), [survey](https://github.com/influenzanet/influenzanet/wiki/Database-Infos#survey-db) and [content](https://github.com/influenzanet/influenzanet/wiki/Database-Infos#content-db) database.
+Influenzanet will be used in [multiple European countries](https://github.com/influenzanet/influenzanet/wiki/Influenzanet-History-&-Members). Due to different legislation in these countries, each country will have a unique instance, separated from the other instances. An instance is a single backend installation that supports the connection of multiple [database](https://github.com/influenzanet/influenzanet/wiki/Database-Infos) instances, for example, to store data of different regions separately. Each instance consists of their own separate [user](https://github.com/influenzanet/influenzanet/wiki/Database-Infos#user-db), [survey](https://github.com/influenzanet/influenzanet/wiki/Database-Infos#survey-db) and [content](https://github.com/influenzanet/influenzanet/wiki/Database-Infos#content-db) database.
 
 
 ## Instance Manager
