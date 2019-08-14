@@ -67,7 +67,7 @@ This service is responsible for the management of [studies](https://github.com/i
 Allows defining the duration of a study.  
 [User](https://github.com/influenzanet/influenzanet/wiki/Global-naming-conventions#user-1) can subscribe and unsubscribe to a study. 
 
-Surveys can be sent out time-triggered and event-triggered. 
+[Surveys](https://github.com/influenzanet/influenzanet/wiki/Global-naming-conventions#survey) can be sent out time-triggered and event-triggered. 
 In the case of time-triggered sending out of surveys, the surveys will be sent out, after a defined period has passed, or once a specific date and time are reached.
 In the case of event-triggered sending out of surveys, surveys can be sent out, once an event has occurred. 
 Once a user is subscribed, event-triggered and time-triggered surveys are sent.
