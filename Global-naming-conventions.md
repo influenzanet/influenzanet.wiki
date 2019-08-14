@@ -30,15 +30,13 @@ A trigger consists of a condition and an action. Once a condition is fulfilled, 
 
 ### Condition
 A condition is a state.
-
-*ToDo:*
-* Add text
+Conditions can be time-based or event-based.
+* time-based: a predefined time is reached, e.g. the last survey was sent a week ago.
+* event-based: a predefined event occurred, e.g. the user is sick.
 
 ### Action
 An action is a process to be performed.
 
-*ToDo:*
-* Add text
 
 ## Survey
 A survey is a data collection tool to perform survey research.
