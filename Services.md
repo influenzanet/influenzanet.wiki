@@ -9,8 +9,7 @@ Authentication service manages authentication of the user and the (creation, val
 ### Functions
 * Login
   * Login with login credentials
-  * Login with Facebook
-  * Login with Google
+  * Login with Access Token
 * Handling of failed login attempts
   * Tracking number of failed login attempts
   * Reset after a successful attempt
