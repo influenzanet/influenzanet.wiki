@@ -26,7 +26,7 @@ The login credentials used to access Influenzanet are email address and password
 Any valid Email address is accepted.
 ### Password
 Password stored in the User DB. For security reasons they are not stored in plain text but are [hashed](https://en.wikipedia.org/wiki/Hash_function) with a [salt](https://en.wikipedia.org/wiki/Salt_(cryptography)).
-(Question: Are there any rules that need to be followed, regarding the password (length; Different types of character;...))
+The password is required to have a length of at least 8 characters and at least three of the four character types (lowercase, uppercase, number, and symbol) must be included.
 
 #Token-based authentication
 ## Token Types
