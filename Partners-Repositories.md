@@ -1,0 +1,3 @@
+- Switzerland [Grippenet-ch](https://github.com/grippenet-ch)
+- Italy [Influweb-IT](https://github.com/influweb-IT)
+- France [GrippeNet.fr](https://github.com/grippenet)
